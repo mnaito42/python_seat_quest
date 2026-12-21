@@ -6,14 +6,14 @@ people = ['Nit', 'Uchi', 'Key', 'Black', 'Name', 'Win', 'Miya', 'Mayu', 'Lake', 
 
 uchisei = {'Nit', 'Uchi'}
 women = {'Mayu', 'Lake', 'Julia'}
-rice = {'Miya', 'Lake'}
+rice = {'Miya', 'Lake', 'Julia'}
 ma = {'Uchi', 'Mayu'}
 k_start = {'Key', 'Win'}
 first_ski = {'Win', 'Black'}
-old = {'Name', 'Lake'}
-kentei2 = {'Nit', 'Uchi', 'Julia'}
-nurse = {'Uchi', 'Lake'}
-chiba = {'Name', 'Black'}
+old = {'Name', 'Key', 'Nit', 'Lake'}
+kentei2 = {'Julia', 'Key'}
+nurse = {'Uchi', 'Julia'}
+chiba = {'Black'}
 
 solutions = []
 
